@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-02T14:52:25Z",
+  "updatedAt": "2026-12-02T14:58:37Z",
   "plugins": [
     {
       "id": "looping-video",
@@ -335,7 +335,7 @@
     {
       "id": "presentasjon",
       "name": "Presentasjon",
-      "version": "0.1.82",
+      "version": "0.1.83",
       "description": "Lysbilder i Faktisk-stil som blir en ferdig Keynote-presentasjon: lysbildetyper for kurs og foredrag, case-grafikk (lydanalyse, verktøyresultater, spredning, kart, tidslinje), bygg per klikk, magisk flytting og bilder og klipp i stor visning. Mediene ligger på maskinen, ikke Labrador.",
       "beta": true,
       "betaUsers": [
@@ -344,9 +344,9 @@
         "57a5589dbd0f1333d7c55700fcbdd245371be3ffd729a148a55613867555225b"
       ],
       "minStudioVersion": "0.8.3",
-      "bundleUrl": "https://raw.githubusercontent.com/stianbrathen/faktiskorg-studio-plugins/main/plugins/presentasjon/0.1.82/bundle.json",
-      "changelog": "Velg flere lysbilder, rediger teksten i Kapitteloversikten, vendekort vendes på begge sider i Keynote",
-      "sha256": "b70cf2f73855c29921371effa824fecfd054eabbf9d7575c67bc5773b2512d8f"
+      "bundleUrl": "https://raw.githubusercontent.com/stianbrathen/faktiskorg-studio-plugins/main/plugins/presentasjon/0.1.83/bundle.json",
+      "changelog": "Velg flere lysbilder i lista",
+      "sha256": "10944d151e795dcd711652824b7aa8832fc2ba1ebbd4c06da4a023ab230afe89"
     }
   ]
 }
