@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-02T14:14:56Z",
+  "updatedAt": "2026-12-02T14:52:25Z",
   "plugins": [
     {
       "id": "looping-video",
@@ -345,8 +345,8 @@
       ],
       "minStudioVersion": "0.8.3",
       "bundleUrl": "https://raw.githubusercontent.com/stianbrathen/faktiskorg-studio-plugins/main/plugins/presentasjon/0.1.82/bundle.json",
-      "changelog": "Kapitteloversikten kan redigeres, og vendekort med tekst vendes på begge sider i Keynote",
-      "sha256": "5266cbf752a95a55a352e4ad53320ac22ada1139bd1e874fd61a7202c7baff52"
+      "changelog": "Velg flere lysbilder, rediger teksten i Kapitteloversikten, vendekort vendes på begge sider i Keynote",
+      "sha256": "b70cf2f73855c29921371effa824fecfd054eabbf9d7575c67bc5773b2512d8f"
     }
   ]
 }
