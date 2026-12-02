@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-02T12:00:46Z",
+  "updatedAt": "2026-12-02T12:03:01Z",
   "plugins": [
     {
       "id": "looping-video",
@@ -335,7 +335,7 @@
     {
       "id": "presentasjon",
       "name": "Presentasjon",
-      "version": "0.1.78",
+      "version": "0.1.79",
       "description": "Lysbilder i Faktisk-stil som blir en ferdig Keynote-presentasjon: lysbildetyper for kurs og foredrag, case-grafikk (lydanalyse, verktøyresultater, spredning, kart, tidslinje), bygg per klikk, magisk flytting og bilder og klipp i stor visning. Mediene ligger på maskinen, ikke Labrador.",
       "beta": true,
       "betaUsers": [
@@ -344,9 +344,9 @@
         "57a5589dbd0f1333d7c55700fcbdd245371be3ffd729a148a55613867555225b"
       ],
       "minStudioVersion": "0.8.3",
-      "bundleUrl": "https://raw.githubusercontent.com/stianbrathen/faktiskorg-studio-plugins/main/plugins/presentasjon/0.1.78/bundle.json",
-      "changelog": "Klipp i vendekort: starter når kortet vendes, stopper ved neste",
-      "sha256": "d8c12d2b7db1ee2e0fda7b236ac0cba258d70ba629d6e63c0efb576ca044f8d0"
+      "bundleUrl": "https://raw.githubusercontent.com/stianbrathen/faktiskorg-studio-plugins/main/plugins/presentasjon/0.1.79/bundle.json",
+      "changelog": "Bilder og klipp i kort uten egen kant, riktig farge rundt klipp",
+      "sha256": "8da644717b722dbb28973de81de71e3f84a811aacd0bdf313aa12d120e2fc9cd"
     }
   ]
 }
