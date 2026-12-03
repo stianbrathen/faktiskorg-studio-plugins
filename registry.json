@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-03T10:20:25Z",
+  "updatedAt": "2026-12-03T19:12:35Z",
   "plugins": [
     {
       "id": "looping-video",
@@ -75,12 +75,12 @@
     {
       "id": "bildeanalyse",
       "name": "Bildeanalyse",
-      "version": "0.1.32",
+      "version": "0.1.33",
       "description": "Sammenlign bildepar. A og B peker innover mot streken.",
-      "minStudioVersion": "0.2.0",
-      "bundleUrl": "https://raw.githubusercontent.com/stianbrathen/faktiskorg-studio-plugins/main/plugins/bildeanalyse/0.1.32/bundle.json",
-      "changelog": "Sidepanel og forhåndsvisning kan rulles på små skjermer",
-      "sha256": "57925aa64c978732c0049826f45833ff1729b0e6bb0e644c67ef42a3be5262c2"
+      "minStudioVersion": "0.7.0",
+      "bundleUrl": "https://raw.githubusercontent.com/stianbrathen/faktiskorg-studio-plugins/main/plugins/bildeanalyse/0.1.33/bundle.json",
+      "changelog": "Hent bilder og kilde-videoer fra Labrador: «+ Fra Labrador» og «Last opp…», bytt bilde per rad, bildene lastes automatisk",
+      "sha256": "4f39baab8ac1faa97846da8632142a36475fcc0ce6f4d3b5f078853c5330d54b"
     },
     {
       "id": "video-hoydepunkter",
