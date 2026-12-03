@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-03T19:12:35Z",
+  "updatedAt": "2026-12-03T19:28:36Z",
   "plugins": [
     {
       "id": "looping-video",
@@ -25,12 +25,12 @@
     {
       "id": "for-og-etter",
       "name": "Før og etter slider",
-      "version": "0.1.7",
+      "version": "0.1.8",
       "description": "Sammenlign to bilder.",
       "minStudioVersion": "0.2.0",
-      "bundleUrl": "https://raw.githubusercontent.com/stianbrathen/faktiskorg-studio-plugins/main/plugins/for-og-etter/0.1.7/bundle.json",
-      "changelog": "Sidepanel og forhåndsvisning kan rulles på små skjermer",
-      "sha256": "71edd0eb56a52bcc2f00347c6247852e1bc2c8d82a4071ed983e9e519c5a0655"
+      "bundleUrl": "https://raw.githubusercontent.com/stianbrathen/faktiskorg-studio-plugins/main/plugins/for-og-etter/0.1.8/bundle.json",
+      "changelog": "Velg format (som et av bildene, 16:9, 4:3, 3:2, 1:1, 4:5, 9:16). Bildene fyller rammen uten overlapp. Juster zoom, posisjon og rotasjon per bilde, med gjennomsiktig visning for å få før og etter til å treffe hverandre.",
+      "sha256": "9ae6723fdde52d43c64a45f16f0448eeab8a5c602dbe740befc47e644c2339a5"
     },
     {
       "id": "bilde-markering",
