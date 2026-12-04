@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T14:23:05Z",
+  "updatedAt": "2026-12-04T14:30:13Z",
   "plugins": [
     {
       "id": "looping-video",
@@ -55,12 +55,12 @@
     {
       "id": "pop-up",
       "name": "Pop up",
-      "version": "0.3.8",
+      "version": "0.3.9",
       "description": "Bilde med tykk grå ramme, logo til venstre, bildetekst venstrejustert mot logoen.",
       "minStudioVersion": "0.2.0",
-      "bundleUrl": "https://raw.githubusercontent.com/stianbrathen/faktiskorg-studio-plugins/main/plugins/pop-up/0.3.8/bundle.json",
-      "changelog": "Hent bilder fra Labrador («+ Fra Labrador», ▾ per bilde) og last opp nye bilder direkte.",
-      "sha256": "ece2b3f878c587c2e71bd40f9deae4abfde8667086a7b86e3045747c7fe2d806"
+      "bundleUrl": "https://raw.githubusercontent.com/stianbrathen/faktiskorg-studio-plugins/main/plugins/pop-up/0.3.9/bundle.json",
+      "changelog": "Bildeteksten i forhåndsvisningen er grå som i artikkelen (synes på hvit bakgrunn), og hvit når du velger mørk bakgrunn.",
+      "sha256": "58003c8da17e00bbd283d0edb60353735691112a73b880c60dba34c0903be661"
     },
     {
       "id": "parallax-collage",
