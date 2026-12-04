@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T14:03:46Z",
+  "updatedAt": "2026-12-04T14:10:06Z",
   "plugins": [
     {
       "id": "looping-video",
@@ -25,12 +25,12 @@
     {
       "id": "for-og-etter",
       "name": "Før og etter slider",
-      "version": "0.1.10",
+      "version": "0.1.11",
       "description": "Sammenlign to bilder.",
       "minStudioVersion": "0.2.0",
-      "bundleUrl": "https://raw.githubusercontent.com/stianbrathen/faktiskorg-studio-plugins/main/plugins/for-og-etter/0.1.10/bundle.json",
-      "changelog": "Forhåndsvisningen i Studio holder formatet (ble strukket når vinduet ble dratt ut). Stående formater i embedden blir ikke høyere enn skjermen.",
-      "sha256": "44c3e77d2bb2e6d3311aabb1a093f2470a16ddd5fbfeacf73997f2997ec00d2e"
+      "bundleUrl": "https://raw.githubusercontent.com/stianbrathen/faktiskorg-studio-plugins/main/plugins/for-og-etter/0.1.11/bundle.json",
+      "changelog": "Bildene dekker alltid hele rammen, også når de er flyttet eller rotert (ingen kant ytterst). Sliderknappen holdes helt inne i bildet. Plass til Studios bakgrunnsvelger over «Etter».",
+      "sha256": "49f15c00454c7f7a43a3e1df2526c87962ca262997c0e2b3594169d7a2423b63"
     },
     {
       "id": "bilde-markering",
