@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T13:59:47Z",
+  "updatedAt": "2026-12-04T14:03:46Z",
   "plugins": [
     {
       "id": "looping-video",
@@ -25,12 +25,12 @@
     {
       "id": "for-og-etter",
       "name": "Før og etter slider",
-      "version": "0.1.9",
+      "version": "0.1.10",
       "description": "Sammenlign to bilder.",
       "minStudioVersion": "0.2.0",
-      "bundleUrl": "https://raw.githubusercontent.com/stianbrathen/faktiskorg-studio-plugins/main/plugins/for-og-etter/0.1.9/bundle.json",
-      "changelog": "Før/Etter-boksene følger bildekantene, også når embedden strekkes til full bredde og i Studio-vinduet.",
-      "sha256": "14b482f82e1079f92a605d953a8d1b545ce551e1541f9cd58713691d60c06445"
+      "bundleUrl": "https://raw.githubusercontent.com/stianbrathen/faktiskorg-studio-plugins/main/plugins/for-og-etter/0.1.10/bundle.json",
+      "changelog": "Forhåndsvisningen i Studio holder formatet (ble strukket når vinduet ble dratt ut). Stående formater i embedden blir ikke høyere enn skjermen.",
+      "sha256": "44c3e77d2bb2e6d3311aabb1a093f2470a16ddd5fbfeacf73997f2997ec00d2e"
     },
     {
       "id": "bilde-markering",
