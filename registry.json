@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T14:17:34Z",
+  "updatedAt": "2026-12-04T14:23:05Z",
   "plugins": [
     {
       "id": "looping-video",
@@ -295,12 +295,12 @@
     {
       "id": "hendelseskart",
       "name": "Hendelseskart",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "description": "Marker hendelser på et kart eller bilde med nummererte, klikkbare punkter. Hvert punkt åpner en popup i Faktisk-stil med tittel, tekst og valgfritt bilde. Genererer embed for Labrador.",
       "minStudioVersion": "0.6.3",
-      "bundleUrl": "https://raw.githubusercontent.com/stianbrathen/faktiskorg-studio-plugins/main/plugins/hendelseskart/0.1.1/bundle.json",
-      "changelog": "Sidepanel og forhåndsvisning kan rulles på små skjermer",
-      "sha256": "2c2e1356135f62311e8b5098cccdd458b5a6cd32bab7eea524ad40703d2a0a2f"
+      "bundleUrl": "https://raw.githubusercontent.com/stianbrathen/faktiskorg-studio-plugins/main/plugins/hendelseskart/0.1.2/bundle.json",
+      "changelog": "Bildet i popupen per punkt kan hentes fra Labrador («Mine filer») eller lastes opp direkte.",
+      "sha256": "9bb59b32dada66fd5315f3b79b04292a64020b9119637e45d2f18c901f10db12"
     },
     {
       "id": "kontokart",
