@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-09T12:32:04Z",
+  "updatedAt": "2026-12-09T13:06:08Z",
   "plugins": [
     {
       "id": "looping-video",
@@ -335,7 +335,7 @@
     {
       "id": "presentasjon",
       "name": "Presentasjon",
-      "version": "0.1.88",
+      "version": "0.1.89",
       "description": "Lysbilder i Faktisk-stil som blir en ferdig Keynote-presentasjon: lysbildetyper for kurs og foredrag, case-grafikk (lydanalyse, verktøyresultater, spredning, kart, tidslinje), bygg per klikk, magisk flytting og bilder og klipp i stor visning. Mediene ligger på maskinen, ikke Labrador.",
       "beta": true,
       "betaUsers": [
@@ -344,9 +344,9 @@
         "57a5589dbd0f1333d7c55700fcbdd245371be3ffd729a148a55613867555225b"
       ],
       "minStudioVersion": "0.8.3",
-      "bundleUrl": "https://raw.githubusercontent.com/stianbrathen/faktiskorg-studio-plugins/main/plugins/presentasjon/0.1.88/bundle.json",
-      "changelog": "Bilder og klipp kan også vises i fullskjerm, ett og ett",
-      "sha256": "8b50c5e7cbd18df8f8555403daaad7ba0c3032ee387a1ac8b47357c6837dcdec"
+      "bundleUrl": "https://raw.githubusercontent.com/stianbrathen/faktiskorg-studio-plugins/main/plugins/presentasjon/0.1.89/bundle.json",
+      "changelog": "Kort ned klipp: velg start og slutt",
+      "sha256": "1c800e78936d27cdab9ab0509fffb62c156b41d57be1855681f660b9a0a2d984"
     }
   ]
 }
