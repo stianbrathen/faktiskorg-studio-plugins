@@ -73,6 +73,30 @@ fi
 echo "✓ Plugin:  $PLUGIN_ID"
 echo "✓ Versjon: $VERSION"
 echo ""
+# 0) Plugins som bygges fra en kildefil (scripts/<id>/lag-plugin.py + prototype.html i Studio-repoen):
+#    den ferdige index.html skal være nøyaktig det kildefila bygger til. Er den endret direkte, ville neste
+#    bygg fra kildefila slette endringene uten at noen merker det (skjedde med presentasjon 0.1.85/0.1.86).
+KILDE_DIR="$STUDIO_DIR/scripts/$PLUGIN_ID"
+if [[ -f "$KILDE_DIR/lag-plugin.py" && -f "$KILDE_DIR/prototype.html" && "${IGNORER_KILDE:-}" != "1" ]]; then
+  echo "→ Sjekker at $PLUGIN_ID/index.html er bygd fra kildefila..."
+  KILDE_TMP=$(mktemp -t kildesjekk.XXXXXX)
+  python3 "$KILDE_DIR/lag-plugin.py" "$KILDE_DIR/prototype.html" "$KILDE_TMP" >/dev/null
+  rens() { sed -E "s/plugin v[0-9.]*//g; s/PLUGIN_VERSION = '[0-9.]*'/PLUGIN_VERSION = ''/" "$1"; }
+  if ! diff -q <(rens "$KILDE_TMP") <(rens "$PLUGIN_SRC/index.html") >/dev/null; then
+    ANTALL=$(diff <(rens "$KILDE_TMP") <(rens "$PLUGIN_SRC/index.html") | grep -c '^[<>]' || true)
+    echo ""
+    echo "❌ $PLUGIN_SRC/index.html er ikke det kildefila bygger til ($ANTALL linjer er ulike)."
+    echo "   Noen har trolig endret den ferdige pluginen direkte. Gjør endringen i"
+    echo "   $KILDE_DIR/prototype.html (eller lag-plugin.py) og bygg på nytt med:"
+    echo "     python3 \"$KILDE_DIR/lag-plugin.py\" \"$KILDE_DIR/prototype.html\" \"$PLUGIN_SRC/index.html\""
+    echo "   Se forskjellen:  diff \"$KILDE_TMP\" \"$PLUGIN_SRC/index.html\""
+    echo "   (Vil du publisere likevel: IGNORER_KILDE=1 $0 $PLUGIN_ID $VERSION \"...\")"
+    exit 1
+  fi
+  rm -f "$KILDE_TMP"
+  echo "  ✓ index.html er bygd fra kildefila"
+  echo ""
+fi
 
 # 1a) Sync shared/ fra kanonisk _shared/-mappe (F2 — én kilde for delte filer)
 SYNC_SCRIPT="$STUDIO_DIR/plugins/_shared/sync-shared.js"

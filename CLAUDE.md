@@ -26,6 +26,10 @@ node ../Faktisk\ Studio/plugins/_shared/sync-shared.js
 
 Vi har opplevd flere uker der bundles ble pushet men registry.json ble glemt lokalt. Sjekk alltid `git status` og `git diff registry.json` før commit. Bekreft push via curl til raw-URL etterpå.
 
+## Plugins som bygges fra en kildefil (Presentasjon)
+
+Har en plugin `../Faktisk Studio/scripts/<id>/lag-plugin.py` og `prototype.html`, er den ferdige `plugins/<id>/index.html` bygd fra dem og skal aldri endres direkte. `release-plugin.sh` bygger den på nytt før publisering og stopper hvis resultatet er ulikt (fanger direkte endringer, som presentasjon 0.1.85/0.1.86). Rett i kildefila og bygg på nytt; bare unntaksvis `IGNORER_KILDE=1 ./release-plugin.sh …`.
+
 ## Standard release-flyt (foretrukket: bruk scriptet)
 
 **Forutsetter:** koden er endret i `~/Dokumenter lokalt/Faktisk prosjekter/Faktisk Studio/plugins/<id>/` og `manifest.json` er bumpet til ny versjon.
