@@ -1,0 +1,413 @@
+{
+  "oppdatert": "2026-12-09",
+  "felles": {
+    "embed": [
+      "Trykk på knappen for å kopiere embed-koden når du er fornøyd med forhåndsvisningen.",
+      "I Labrador: legg inn et Markup-element der grafikken skal stå, og lim inn koden.",
+      "Slå av «Validate input» i Markup-elementet, ellers kan Labrador endre koden.",
+      "Kopier rett fra Studio til Labrador. Koden kan bli kuttet hvis den går via Slack eller e-post."
+    ],
+    "labrador": "Bilder og videoer til artikler skal ligge i Labrador. Logg inn med brikken øverst, så kan du velge fra «Mine filer» eller laste opp rett fra pluginen.",
+    "lagre": "«Lagre…» lagrer arbeidet som et dokument i Finder, med egen mediemappe, så du kan åpne det igjen senere."
+  },
+  "plugins": {
+    "bilde-markering": {
+      "tittel": "Bilde med markering",
+      "kort": "Pek ut og forklar detaljer i et bilde med nummererte punkter, tekstbokser, piler og sirkler.",
+      "type": "embed",
+      "steg": [
+        "Velg bildet fra «Mine filer», last det opp, eller lim inn adressen og trykk «Hent bilde».",
+        "Klikk i bildet for å sette et punkt, og skriv forklaringen i tekstboksen.",
+        "Legg til piler eller sirkler der det trengs. Sirklene kan skaleres og være fylt eller åpen ring.",
+        "Kopier embed-koden og lim den inn i artikkelen."
+      ],
+      "tips": ["Bildet fyller hele boksen, så velg et utsnitt som tåler det."]
+    },
+    "for-og-etter": {
+      "tittel": "Før og etter",
+      "kort": "To bilder oppå hverandre med en slider leseren drar for å se forskjellen.",
+      "type": "embed",
+      "steg": [
+        "Velg før-bildet og etter-bildet (fra «Mine filer» eller med adresse), og trykk «Hent bilder».",
+        "Velg format.",
+        "Rett bildene inn mot hverandre med zoom, flytting og rotering, hver for seg.",
+        "Kopier embed-koden og lim den inn i artikkelen."
+      ],
+      "tips": ["Passer for redigerte eller manipulerte bilder, satellittbilder over tid og skjermbilder før og etter en endring."]
+    },
+    "pop-up": {
+      "tittel": "Pop up",
+      "kort": "Bilde i lys grå ramme med logo og bildetekst. Leseren klikker for å se det stort.",
+      "type": "embed",
+      "steg": [
+        "Velg ett bilde, eller flere til et lite galleri.",
+        "Skriv bildetekst og fotokreditt, og velg logo hvis bildet viser et innlegg fra en plattform.",
+        "Kopier embed-koden og lim den inn i artikkelen."
+      ],
+      "tips": ["For utklipte PNG-er: velg «Ingen ramme eller bakgrunn»."]
+    },
+    "parallax-collage": {
+      "tittel": "Parallax bildecollage",
+      "kort": "Bilder som beveger seg i ulikt tempo når leseren scroller, for dybde i toppen av en sak.",
+      "type": "embed",
+      "steg": [
+        "Legg inn bildene og plasser dem i forhåndsvisningen.",
+        "Gi hvert bilde en dybde. Det bestemmer hvor fort det beveger seg.",
+        "Juster mobilvisningen for seg. «Kopier posisjon til andre visningen» tar med plasseringen.",
+        "Kopier embed-koden og lim den inn i artikkelen."
+      ],
+      "tips": ["Bildene må ligge i Labrador. Lokale filer stoppes ved eksport, så artikkelen ikke blir tung."]
+    },
+    "bildeanalyse": {
+      "tittel": "Bildeanalyse",
+      "kort": "Bildepar side om side med fargede rammer, for å vise hva som hører sammen.",
+      "type": "embed",
+      "steg": [
+        "Legg inn bildene i par (opptil 16 bilder) og trykk «Hent bilder».",
+        "Gi bildene som hører sammen samme farge.",
+        "Sett A/B-markeringer der det trengs.",
+        "Kopier embed-koden og lim den inn i artikkelen."
+      ],
+      "tips": ["Leseren kan klikke en farge og bla gjennom bildene som hører sammen."]
+    },
+    "personbilde": {
+      "tittel": "Personbilde",
+      "kort": "Portrett med navn og tittel, i boks eller sirkel.",
+      "type": "embed",
+      "steg": [
+        "Velg portrettet.",
+        "Velg form (boks eller sirkel), og om det skal ha ramme og skygge.",
+        "Skriv navn og tittel, og velg om teksten skal stå under, i en boks eller i bobler.",
+        "Kopier embed-koden og lim den inn i artikkelen."
+      ]
+    },
+    "utklipp-boks": {
+      "tittel": "Utklipp i boks",
+      "kort": "Et utklipp uten bakgrunn som glir opp i en boks når leseren scroller dit.",
+      "type": "embed",
+      "steg": [
+        "Velg utklippet. Det må være en PNG uten bakgrunn.",
+        "Velg hva som skal ligge bak: farge, bilde eller video.",
+        "Flytt, skaler og vinkle utklippet i forhåndsvisningen, og juster varighet og forsinkelse.",
+        "Kopier embed-koden og lim den inn i artikkelen."
+      ],
+      "tips": ["Boksen kan ha egen variant for mobil."]
+    },
+    "medieslider": {
+      "tittel": "Medieslider",
+      "kort": "Slider med egne bilder og klipp, for eksempel skjermbilder av innlegg.",
+      "type": "embed",
+      "steg": [
+        "Legg inn bilder og klipp, ett om gangen eller med «Last opp…».",
+        "Skriv bildetekst, kilde og dato på hvert kort, og legg inn lenker (for eksempel arkivert kopi og første publisering).",
+        "Velg kortform og visning: stort over hele skjermen, opp over siden, eller bare i slideren.",
+        "Kopier embed-koden og lim den inn i artikkelen."
+      ],
+      "tips": ["«Hent fra eksisterende embed» lar deg endre en slider som allerede er publisert."]
+    },
+    "looping-video": {
+      "tittel": "Looping videoklipp",
+      "kort": "Kort, lydløst klipp som går i loop i teksten, som en GIF i god kvalitet.",
+      "type": "embed",
+      "steg": [
+        "Velg videoen fra «Mine filer», last den opp, eller lim inn adressen og trykk «Hent video».",
+        "Trim klippet og velg stillbilde.",
+        "Kopier embed-koden og lim den inn i artikkelen."
+      ],
+      "tips": [
+        "Filen bør være H.264 med «faststart» (Web Optimized), ellers kan den starte tregt.",
+        "Spiller den ikke på en iPhone? Sjekk telefonens innstilling for automatisk avspilling."
+      ]
+    },
+    "video-player": {
+      "tittel": "Videoavspiller",
+      "kort": "Video med lyd og kontroller, for lengre klipp der lyden er viktig.",
+      "type": "embed",
+      "steg": [
+        "Velg videoen og trykk «Hent video».",
+        "Velg høyde (også for stående video), og trim om du vil.",
+        "Velg stillbilde.",
+        "Kopier embed-koden og lim den inn i artikkelen."
+      ]
+    },
+    "video-hoydepunkter": {
+      "tittel": "Videohøydepunkter",
+      "kort": "La leseren hoppe rett til de viktigste øyeblikkene i en lang video.",
+      "type": "embed",
+      "steg": [
+        "Velg videoen og trykk «Hent video».",
+        "Spol til hvert høydepunkt og marker det. Gi det et navn.",
+        "Slå på sakte film der det trengs.",
+        "Kopier embed-koden og lim den inn i artikkelen."
+      ]
+    },
+    "videoslider": {
+      "tittel": "Videoslider",
+      "kort": "Stående videoer på rad, for eksempel TikTok-videoene våre. Et trykk åpner videoen stort med lyd.",
+      "type": "embed",
+      "steg": [
+        "Legg inn videoene fra Labrador, eller last dem opp med «Last opp video…».",
+        "Lag stillbilder: «Lag alle stillbilder i Labrador».",
+        "Ordne rekkefølgen og skriv tekst der det trengs.",
+        "Kopier embed-koden og lim den inn i artikkelen eller på forsiden."
+      ],
+      "tips": ["«Hent fra eksisterende embed» lar deg legge til nye videoer i en slider som allerede er publisert."]
+    },
+    "podkast": {
+      "tittel": "Podkast",
+      "kort": "Spillerboks for videopodkasten, med video fra YouTube eller Mux.",
+      "type": "embed",
+      "steg": [
+        "Lim inn YouTube-lenken eller Mux-adressen, eller trykk «Hent episoder».",
+        "Skriv tittel og tekst, og legg inn lenker til Spotify og Apple Podcasts.",
+        "Velg om en kort, stum løkke skal spille før leseren trykker play.",
+        "Kopier embed-koden og lim den inn i artikkelen eller på forsiden."
+      ],
+      "tips": ["Kopier rett fra Studio. En embed som gikk via Slack, ble kuttet og fjernet alt under boksen på forsiden."]
+    },
+    "tabell": {
+      "tittel": "Tabell",
+      "kort": "Tabell i Faktisk-stil med søyler, andeler og valgfritt bilde per rad.",
+      "type": "embed",
+      "steg": [
+        "Skriv inn radene, eller importer dem fra et regneark.",
+        "Velg om verdiene er tall (andelen regnes ut) eller ferdige prosenter.",
+        "Legg inn bilde per rad hvis du vil, og skriv tittel, undertittel og kilde.",
+        "Kopier embed-koden og lim den inn i artikkelen."
+      ]
+    },
+    "chatbobler": {
+      "tittel": "Chatbobler",
+      "kort": "Gjenskap en chatsamtale i stil fra iMessage, WhatsApp, Messenger og andre.",
+      "type": "embed",
+      "steg": [
+        "Velg stil (app, lys eller mørk) og visning: chatvindu, bare bobler eller profil og bobler.",
+        "Skriv meldingene. Cmd+Enter lager neste melding fra motparten.",
+        "Juster pause og skrivetid per melding hvis du vil.",
+        "Kopier embed-koden og lim den inn i artikkelen."
+      ],
+      "tips": ["Kan også eksporteres som video til SoMe.", "Lenker i boblene er ikke klikkbare. De kan være svindel."]
+    },
+    "hendelseskart": {
+      "tittel": "Hendelseskart",
+      "kort": "Nummererte, klikkbare punkter på et kart eller et eget bilde.",
+      "type": "embed",
+      "steg": [
+        "Velg kart (søk etter stedet) eller eget bilde.",
+        "Klikk for å sette punkter, og skriv tittel, tekst og eventuelt bilde for hvert punkt.",
+        "Kopier embed-koden. Kartet lagres som ett bilde i Labrador.",
+        "Lim koden inn i artikkelen."
+      ],
+      "tips": ["Kartet krediterer OpenStreetMap nederst, slik lisensen krever."]
+    },
+    "reaksjoner": {
+      "tittel": "Reaksjoner",
+      "kort": "Liste over innlegg i sosiale medier med antall reaksjoner og lenke.",
+      "type": "embed",
+      "steg": [
+        "Legg inn innleggene: bilde, tekst og antall reaksjoner. Rader kan importeres fra regneark.",
+        "Legg inn lenke til arkivert kopi eller selve innlegget.",
+        "Kopier embed-koden og lim den inn i artikkelen."
+      ]
+    },
+    "kontokart": {
+      "tittel": "Kontokart",
+      "kort": "Kartlegg kontoer og landene de styres fra.",
+      "type": "embed",
+      "steg": [
+        "Legg inn kontoene, lim dem inn eller importer fra regneark.",
+        "Velg visning: tabell med klode, verdenskart med buer, eller nettverksklode.",
+        "Fremhev eksempelkontoer hvis du vil.",
+        "Kopier embed-koden og lim den inn i artikkelen."
+      ]
+    },
+    "logo-nettverk": {
+      "tittel": "Logo-nettverk",
+      "kort": "Animert toppgrafikk der et nettverk vokser ut fra en logo.",
+      "type": "embed",
+      "steg": [
+        "Velg logoen. Bruk PNG med gjennomsiktig bakgrunn (Labrador tar ikke imot SVG).",
+        "Velg stil: tett nett eller enkelt nettverk.",
+        "Legg til symboler på nodene hvis du vil.",
+        "Kopier embed-koden og lim den inn i artikkelen."
+      ]
+    },
+    "prikkeklode": {
+      "tittel": "Prikkeklode",
+      "kort": "Klode med buer fra der kontoer styres fra til landene de er rettet mot.",
+      "type": "embed",
+      "steg": [
+        "Legg inn kontoene med land de styres fra og land de er rettet mot.",
+        "Legg inn skjermbilder og en kort tekst om hva vi fant for hver konto.",
+        "Bekreft adminland. Studio spør før kopiering hvis noe ikke er bekreftet.",
+        "Kopier embed-koden og lim den inn i artikkelen."
+      ]
+    },
+    "mobilnettverk": {
+      "tittel": "Mobilnettverk",
+      "kort": "Skjermbilder i mobiltelefoner i et glødende nettverk.",
+      "type": "embed",
+      "steg": [
+        "Legg inn skjermbildene: «Last opp flere…», dra dem inn, eller velg flere fra «Mine filer».",
+        "Velg visning: nettverk i lag, karusell eller side om side.",
+        "Velg bakgrunn.",
+        "Kopier embed-koden og lim den inn i artikkelen."
+      ]
+    },
+    "metodeboks": {
+      "tittel": "Metodeboks",
+      "kort": "Faktaboks som viser hva vi vet og hva vi ikke vet.",
+      "type": "embed",
+      "steg": [
+        "Skriv stikktittel og tittel.",
+        "Legg inn punktene og velg ikon: dokumentert, observert, vet ikke eller info.",
+        "Legg til kilde, og eventuelt klode-illustrasjonen.",
+        "Kopier embed-koden og lim den inn i artikkelen."
+      ],
+      "tips": ["Trenger ikke Labrador-innlogging."]
+    },
+    "loop-illustrasjon": {
+      "tittel": "Loop-illustrasjon",
+      "kort": "Animert illustrasjon i loop, satt sammen av lag.",
+      "type": "embed",
+      "steg": [
+        "Legg til lag: bakgrunn, bilder, logoer, video, ringer, nettverk, mobiler eller chatbobler.",
+        "Gi lagene effekter (spinn, puls, sveving) og inn- og ut-animasjoner.",
+        "Samle lag i mapper hvis de skal animeres sammen.",
+        "Kopier embed-koden, eller eksporter video til SoMe og TV."
+      ]
+    },
+    "teksting": {
+      "tittel": "Teksting",
+      "kort": "Gjør tale i en video om til tekster, helt lokalt på Macen.",
+      "type": "fil",
+      "steg": [
+        "Velg videoen og språk. Lim inn manus hvis du har det, så blir navn stavet riktig.",
+        "Trykk «Transkriber». Første gang lastes språkmodellen ned.",
+        "Rett teksten. Enter deler en bit, Backspace fletter med forrige. Avvik fra manuset er gule.",
+        "Eksporter til Final Cut, som SRT, eller som video med innbrent tekst."
+      ],
+      "tips": ["Engelske sitater i norsk tale må alltid sjekkes.", "Klikk på en tidskode for å spole dit."]
+    },
+    "klippsamler": {
+      "tittel": "Klippsamler",
+      "kort": "Sett sammen flere klipp til én video.",
+      "type": "fil",
+      "steg": [
+        "Legg inn klippene.",
+        "Trim hvert klipp og ordne rekkefølgen.",
+        "Velg format og om lyden skal være med.",
+        "Trykk «Eksporter samlet klipp»."
+      ],
+      "tips": ["Trenger du musikk, effekter eller flere spor, bruk Final Cut."]
+    },
+    "keynote-klipp": {
+      "tittel": "Keynote-klipp",
+      "kort": "Stumme klipp med runde hjørner og ekte gjennomsiktighet, klare for Keynote.",
+      "type": "fil",
+      "steg": [
+        "Velg klippet fra Macen.",
+        "Velg format (mobil, bred eller kvadrat), utsnitt, hjørner og ramme.",
+        "Velg om lyden skal være med.",
+        "Trykk «Eksporter til Keynote…» og dra fila inn i Keynote."
+      ],
+      "tips": ["Fila må være .mov. MP4 mister gjennomsiktigheten."]
+    },
+    "video-sensur": {
+      "tittel": "Videosensur",
+      "kort": "Sensurer ansikter, brukernavn eller områder med blur som følger motivet.",
+      "type": "fil",
+      "steg": [
+        "Velg videoen og trykk «Hent video».",
+        "Under «Finn og sensurer»: skriv et brukernavn, finn ansikter, eller marker et område og trykk «Spor →».",
+        "Gå gjennom usikre partier med «Neste usikre ▶» (tasten U), og rett maskene.",
+        "Trykk «Eksporter video…»."
+      ],
+      "tips": ["Masker kan skjules og vises igjen med H og V.", "Svært små navn leses ikke. Marker dem med «Spor →»."]
+    },
+    "some-bilde": {
+      "tittel": "SoMe-bilde",
+      "kort": "Kvadratiske bilder til Facebook og andre sosiale medier.",
+      "type": "fil",
+      "steg": [
+        "Velg bakgrunnsbilde, eller to bilder med delestrek.",
+        "Skriv teksten. Den deles automatisk på linjer i blå bokser.",
+        "Legg til partnerlogo hvis det trengs.",
+        "Lagre som PNG eller JPG, eller kopier til utklippstavlen."
+      ]
+    },
+    "bildemal": {
+      "tittel": "Bildemal",
+      "kort": "Fremhev utsnitt av et bilde med bokser eller sirkler i hvit ramme.",
+      "type": "fil",
+      "steg": [
+        "Velg format og bakgrunnsbilde.",
+        "Legg til bokser eller sirkler, og velg utsnittet som skal vises i hver.",
+        "Legg på mørke toninger hvis du vil.",
+        "Lagre som PNG eller JPG, eller kopier til utklippstavlen."
+      ]
+    },
+    "bilde-sensur": {
+      "tittel": "Bildesensur",
+      "kort": "Sensurer ansikter eller områder i et stillbilde.",
+      "type": "fil",
+      "steg": [
+        "Velg bildet og trykk «Hent».",
+        "Legg masker over det som skal skjules: sirkel, oval eller rektangel.",
+        "Velg blur, piksler eller svart felt, og styrke.",
+        "Lagre, kopier, eller trykk «Last opp til Labrador»."
+      ],
+      "tips": ["Originalbildet endres ikke."]
+    },
+    "presentasjon": {
+      "tittel": "Presentasjon",
+      "kort": "Lysbilder i Faktisk-stil som blir en ferdig Keynote-fil.",
+      "type": "fil",
+      "steg": [
+        "Velg lysbildetype i lista og fyll inn tekst, bilder og klipp.",
+        "Velg bygg og overganger under «Lysbilde».",
+        "Spill av i Studio for å se hvordan det blir.",
+        "Trykk «Lag Keynote»."
+      ],
+      "tips": ["Presentasjon har en egen, mer detaljert hjelp med søk i verktøylinja."]
+    },
+    "bevissikring": {
+      "tittel": "Bevissikring",
+      "kort": "Sikre nettsider og innlegg før de forsvinner, med sjekksum og tidsstempel.",
+      "type": "research",
+      "steg": [
+        "Velg eller lag en sak.",
+        "Velg måte: Én side, Profil, Stikkprøver eller Liste.",
+        "Lim inn lenken eller lista, og start sikringen.",
+        "Finn igjen sikringene i saken, og søk i tekst, tale og tekst i bilder."
+      ],
+      "tips": [
+        "Chrome-utvidelsen «Sikre alt jeg ser» sikrer siden du ser på med ett klikk («Hent utvidelsen…»).",
+        "Bruk researchkontoer etter redaksjonens rutine."
+      ]
+    },
+    "verifisering": {
+      "tittel": "Verifisering",
+      "kort": "Samler spor som hjelper deg å vurdere om et bilde eller en video er ekte.",
+      "type": "research",
+      "steg": [
+        "Slipp inn et bilde eller en video.",
+        "Gå gjennom fanene: funn, bilder, lyd og leppesynk, sted og tid, tekst og metadata.",
+        "Bruk bildesøk eller SynthID ved behov. Studio spør før noe sendes ut av maskinen.",
+        "Lagre rapporten."
+      ],
+      "tips": ["Verktøyet gir aldri en dom om «ekte» eller «falsk». Vurderingen gjør du.", "At Content Credentials mangler, beviser ingenting."]
+    },
+    "skjermarkiv": {
+      "tittel": "Skjermarkiv",
+      "kort": "Søkbar oversikt over skjermbilder og skjermopptak.",
+      "type": "research",
+      "steg": [
+        "Velg en mappe med skjermbilder og skjermopptak.",
+        "Vent mens Studio finner nøkkelbilder og leser teksten.",
+        "Søk i teksten, filtrer og hopp rett til riktig tidspunkt.",
+        "Trykk «Oppdater fra mappa» for å ta med nye filer."
+      ]
+    }
+  }
+}
