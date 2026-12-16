@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T12:36:26Z",
+  "updatedAt": "2026-12-16T13:05:54Z",
   "plugins": [
     {
       "id": "looping-video",
@@ -255,12 +255,12 @@
     {
       "id": "bevissikring",
       "name": "Bevissikring",
-      "version": "0.1.6",
+      "version": "0.1.7",
       "description": "Sikre nettsider og SoMe-innlegg før de forsvinner — hele siden, mens den rulles, PDF, nettarkiv, tekst, bilder og video, med manifest, sjekksum og uavhengig tidsstempel for hver sikring, samlet per sak. Profiler og innlegg (Facebook m.fl.), stikkprøver over tid (X, YouTube), «Bare video», import av skjermbilder og opptak fra mobil, søk i tekst, tale og tekst i bilder, «Følg med» når innhold endres eller slettes, kryptert arkiv og Chrome-utvidelse.",
       "minStudioVersion": "0.7.13",
-      "bundleUrl": "https://raw.githubusercontent.com/stianbrathen/faktiskorg-studio-plugins/main/plugins/bevissikring/0.1.6/bundle.json",
-      "changelog": "«Koblet til»: sikringskortet viser verifiseringsrapportene som er laget fra sikringen. Tar imot lenker fra Verifisering (krever Studio 0.8.40).",
-      "sha256": "586c4e4f24c33fa0e486ec45823a740ad0835c214962e01e4f303ea3f84f6a8b"
+      "bundleUrl": "https://raw.githubusercontent.com/stianbrathen/faktiskorg-studio-plugins/main/plugins/bevissikring/0.1.7/bundle.json",
+      "changelog": "Chrome-utvidelsen 0.2.1 kan også koble til Faktisk Research (koder som starter med R-). Ingen endring for Studio.",
+      "sha256": "3919b5573e4c75ecd1f67e48eb4a6b61268b634252c0f2908fedfa61ed97cd1a"
     },
     {
       "id": "podkast",
