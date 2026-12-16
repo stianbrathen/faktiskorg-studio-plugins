@@ -4,7 +4,7 @@ Statisk plugin-register for Faktisk Studio. Serveres via `raw.githubusercontent.
 
 ## Viktig: repoet er offentlig
 
-Alt her kan lastes ned av hvem som helst. **Lisensierte fonter (Neue Haas Grotesk / Haas Grot Text) skal aldri inn i en bundle** — hent dem fra Macen med `local()` i CSS. `release-plugin.sh` stopper bundler med innebygd font. Historikken ble skrevet om 16.12.2026 for å fjerne NHG fra some-bilde 0.1.1–0.1.2: gamle kloner (bl.a. `~/faktiskorg-studio-plugins`) skal ikke brukes til push.
+Alt her kan lastes ned av hvem som helst. **Lisensierte fonter (Neue Haas Grotesk / Haas Grot Text) skal aldri inn i en bundle** — hent dem fra Macen med `local()` i CSS. `release-plugin.sh` stopper bundler med innebygd font. Historikken ble skrevet om 16.12.2026 for å fjerne NHG fra some-bilde 0.1.1–0.1.2: gamle kloner (bl.a. `~/faktiskorg-studio-plugins`) skal ikke brukes til push. De gamle commitene `7879bc9` og `dd9c7bd` kunne fortsatt hentes via SHA hos GitHub; fjerning er bedt om i GitHub Support-sak #5160606 (16.12.2026).
 
 ## Repo-oversikt
 
