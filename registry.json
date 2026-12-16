@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T12:19:59Z",
+  "updatedAt": "2026-12-16T12:20:05Z",
   "plugins": [
     {
       "id": "looping-video",
@@ -325,12 +325,12 @@
     {
       "id": "verifisering",
       "name": "Verifisering",
-      "version": "0.3.0",
+      "version": "0.3.1",
       "description": "Hjelp til å vurdere om en video eller et bilde er ekte: leser Content Credentials (C2PA), IPTC/XMP, EXIF, JPEG-spor og videoens metadata, og lager enkeltbilder, kantbilder, forskjellskart og parallakse du vurderer selv. Lyd og leppesynk, sol og skygge, tekst over tid og bildesøk. Lagrer en rapport. Alt lokalt — ingen samlet ekte/falsk-dom.",
       "minStudioVersion": "0.7.13",
-      "bundleUrl": "https://raw.githubusercontent.com/stianbrathen/faktiskorg-studio-plugins/main/plugins/verifisering/0.3.0/bundle.json",
-      "changelog": "Tekst: finner rester fra AI-chat, usynlige tegn, lenker og metadata i Word/PDF – ingen AI-score",
-      "sha256": "2cd090811e1a12a598d84b1fe4a09ec285f049d702b98cc671f6036a7eae1638"
+      "bundleUrl": "https://raw.githubusercontent.com/stianbrathen/faktiskorg-studio-plugins/main/plugins/verifisering/0.3.1/bundle.json",
+      "changelog": "Tar imot filer fra Bevissikring: viser sak, sikring og fingeravtrykk, kontrollerer SHA-256 mot sikringen og tar kilden med i rapporten (krever Studio 0.8.39).",
+      "sha256": "42a087f7149d80ff6faa2d89e86600f34c96105abffcd83c1a5e74f3a542ff17"
     },
     {
       "id": "presentasjon",
