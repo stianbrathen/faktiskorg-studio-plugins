@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T14:40:53Z",
+  "updatedAt": "2026-12-16T14:50:33Z",
   "plugins": [
     {
       "id": "looping-video",
@@ -365,6 +365,16 @@
       "bundleUrl": "https://raw.githubusercontent.com/stianbrathen/faktiskorg-studio-plugins/main/plugins/scrollfortelling/0.1.2/bundle.json",
       "changelog": "Seks måter teksten kan komme på: kort, blå bokser, stor tekst, zoom til detalj, bokser som blir stående og bokser festet til steder. Stikktittel per steg.",
       "sha256": "05a42360d3276a4b1399ed238b91fbff688834077a871e733de78f2f601df5a7"
+    },
+    {
+      "id": "lydanalyse",
+      "name": "Lydanalyse",
+      "version": "0.1.0",
+      "description": "Undersøk et lydopptak eller lyden i en video: spektrogram med avspilling av utsnitt, format og metadata, øvre båndgrense (tidligere komprimering), sprang i bakgrunnsstøyen, digital stillhet og skjøter, og strømnettets brum (50 Hz), som kan sammenlignes med målt nettfrekvens i Norden (Fingrid) for å kontrollere tidspunktet. Lagrer en rapport. Alt lokalt — ingen samlet ekte/redigert-dom.",
+      "minStudioVersion": "0.8.44",
+      "bundleUrl": "https://raw.githubusercontent.com/stianbrathen/faktiskorg-studio-plugins/main/plugins/lydanalyse/0.1.0/bundle.json",
+      "changelog": "Ny plugin: spektrogram med avspilling, format og metadata, båndgrense, sprang i bakgrunnsstøyen, og strømnettets brum sammenlignet med målt nettfrekvens i Norden (Fingrid). Krever Studio 0.8.44.",
+      "sha256": "4c3dc9cf676e0ff22fbd5cb2c40cc14cda23b382d5334a08e0b1103f84871513"
     }
   ]
 }
