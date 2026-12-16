@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T09:40:31Z",
+  "updatedAt": "2026-12-16T09:42:58Z",
   "plugins": [
     {
       "id": "looping-video",
@@ -341,6 +341,16 @@
       "bundleUrl": "https://raw.githubusercontent.com/stianbrathen/faktiskorg-studio-plugins/main/plugins/presentasjon/0.1.95/bundle.json",
       "changelog": "Faste samarbeidslogoer: Aftenposten, Amedia, GD, NRK, UiS og VG",
       "sha256": "5d7ef52a0b51a09e8926022ae7cbd7500d4c868cc7594007da2670d3c2ec0601"
+    },
+    {
+      "id": "grafikkverktoy",
+      "name": "Grafikkverktøy",
+      "version": "0.1.0",
+      "description": "Rydd logoer: lim inn SVG-kode eller åpne SVG, PNG, WebP eller JPG, fjern bakgrunn og hvite flater, lag ensfarget versjon (hvite deler blir hull), beskjær eller legg logoen på en flate, og last ned som SVG, gjennomsiktig PNG eller PDF. Med Chrome-utvidelsen Logohenter for å hente logoer fra nettsider.",
+      "minStudioVersion": "0.7.0",
+      "bundleUrl": "https://raw.githubusercontent.com/stianbrathen/faktiskorg-studio-plugins/main/plugins/grafikkverktoy/0.1.0/bundle.json",
+      "changelog": "Ny plugin: rydd logoer (SVG, PNG, WebP, JPG) – fjern bakgrunn, ensfarget med hull, beskjær eller legg på flate, last ned som SVG, PNG eller PDF. Med Chrome-utvidelsen Logohenter.",
+      "sha256": "dc6c25061ef84643da7a9c27766762f45d92ecd90fc499e5d56692645a646823"
     }
   ]
 }
