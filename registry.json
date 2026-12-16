@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T09:42:58Z",
+  "updatedAt": "2026-12-16T09:51:21Z",
   "plugins": [
     {
       "id": "looping-video",
@@ -335,12 +335,12 @@
     {
       "id": "presentasjon",
       "name": "Presentasjon",
-      "version": "0.1.95",
+      "version": "0.1.96",
       "description": "Lysbilder i Faktisk-stil som blir en ferdig Keynote-presentasjon: lysbildetyper for kurs og foredrag, case-grafikk (lydanalyse, verktøyresultater, spredning, kart, tidslinje), bygg per klikk, magisk flytting og bilder og klipp i stor visning. Mediene ligger på maskinen, ikke Labrador.",
       "minStudioVersion": "0.8.3",
-      "bundleUrl": "https://raw.githubusercontent.com/stianbrathen/faktiskorg-studio-plugins/main/plugins/presentasjon/0.1.95/bundle.json",
-      "changelog": "Faste samarbeidslogoer: Aftenposten, Amedia, GD, NRK, UiS og VG",
-      "sha256": "5d7ef52a0b51a09e8926022ae7cbd7500d4c868cc7594007da2670d3c2ec0601"
+      "bundleUrl": "https://raw.githubusercontent.com/stianbrathen/faktiskorg-studio-plugins/main/plugins/presentasjon/0.1.96/bundle.json",
+      "changelog": "Ute av beta",
+      "sha256": "c2360cb4b9469f2da8048ef1272819b2413b1348dc5d5eb446887e96fd078986"
     },
     {
       "id": "grafikkverktoy",
