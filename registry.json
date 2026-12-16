@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T13:05:54Z",
+  "updatedAt": "2026-12-16T13:54:14Z",
   "plugins": [
     {
       "id": "looping-video",
@@ -351,6 +351,18 @@
       "bundleUrl": "https://raw.githubusercontent.com/stianbrathen/faktiskorg-studio-plugins/main/plugins/grafikkverktoy/0.1.0/bundle.json",
       "changelog": "Ny plugin: rydd logoer (SVG, PNG, WebP, JPG) – fjern bakgrunn, ensfarget med hull, beskjær eller legg på flate, last ned som SVG, PNG eller PDF. Med Chrome-utvidelsen Logohenter.",
       "sha256": "dc6c25061ef84643da7a9c27766762f45d92ecd90fc499e5d56692645a646823"
+    },
+    {
+      "id": "scrollfortelling",
+      "name": "Scrollfortelling",
+      "version": "0.1.0",
+      "description": "Bilde eller video som står stille mens korte tekstbokser glir over, ett steg per skjermhøyde. Fast høyde fra start, så artikkelen aldri hopper. Med råd mens du skriver, og «Hva har du?» som foreslår hvordan stoffet ditt kan vises. Genererer embed for Labrador.",
+      "beta": true,
+      "betaUsers": [],
+      "minStudioVersion": "0.8.0",
+      "bundleUrl": "https://raw.githubusercontent.com/stianbrathen/faktiskorg-studio-plugins/main/plugins/scrollfortelling/0.1.0/bundle.json",
+      "changelog": "Første betaversjon: scrollfortelling med råd, og «Hva har du?» som foreslår plugins ut fra stoffet",
+      "sha256": "a5b90033d11b9e15b5fd44ac41d4a2f5b451b8830f4dcd3b14d0d204beb6cc50"
     }
   ]
 }
