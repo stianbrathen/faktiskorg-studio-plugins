@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T11:31:06Z",
+  "updatedAt": "2026-12-16T11:34:33Z",
   "plugins": [
     {
       "id": "looping-video",
@@ -175,12 +175,12 @@
     {
       "id": "chatbobler",
       "name": "Chatbobler",
-      "version": "0.2.1",
+      "version": "0.2.2",
       "description": "Gjenskap en chatsamtale i stilen til iMessage, WhatsApp, Telegram, Messenger, Signal eller SMS. Boblene popper opp med skriveindikator når leseren scroller dit. Kan også brukes til én enkelt boble.",
       "minStudioVersion": "0.7.0",
-      "bundleUrl": "https://raw.githubusercontent.com/stianbrathen/faktiskorg-studio-plugins/main/plugins/chatbobler/0.2.1/bundle.json",
-      "changelog": "Sidepanel og forhåndsvisning kan rulles på små skjermer",
-      "sha256": "43f87f087a9fc5aab78cd0f15e7e8131eca1eba50a362da86ee955d5697bd036"
+      "bundleUrl": "https://raw.githubusercontent.com/stianbrathen/faktiskorg-studio-plugins/main/plugins/chatbobler/0.2.2/bundle.json",
+      "changelog": "Videoen bruker Haas Grot Text (Unica77 finnes bare på faktisk.no). Videoknappen stenges med varsel og «Installer fra Faktisk Fonter» hvis fonten mangler. Innbyggingen er uendret.",
+      "sha256": "6008e17aeedea413fee6aa4f7632a2e51e4cf2dcbb6a29bd3beacb8fc6b26f93"
     },
     {
       "id": "logo-nettverk",
