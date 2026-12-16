@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T13:59:31Z",
+  "updatedAt": "2026-12-16T14:08:13Z",
   "plugins": [
     {
       "id": "looping-video",
@@ -355,16 +355,16 @@
     {
       "id": "scrollfortelling",
       "name": "Scrollfortelling",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "description": "Bilde eller video som står stille mens korte tekstbokser glir over, ett steg per skjermhøyde. Fast høyde fra start, så artikkelen aldri hopper. Med råd mens du skriver, og «Hva har du?» som foreslår hvordan stoffet ditt kan vises. Genererer embed for Labrador.",
       "beta": true,
       "betaUsers": [
         "01311650d5f207c4b9320ef594f25da6db6a10f97916364cbcba4f39661d6635"
       ],
       "minStudioVersion": "0.8.0",
-      "bundleUrl": "https://raw.githubusercontent.com/stianbrathen/faktiskorg-studio-plugins/main/plugins/scrollfortelling/0.1.0/bundle.json",
-      "changelog": "Første betaversjon: scrollfortelling med råd, og «Hva har du?» som foreslår plugins ut fra stoffet",
-      "sha256": "a5b90033d11b9e15b5fd44ac41d4a2f5b451b8830f4dcd3b14d0d204beb6cc50"
+      "bundleUrl": "https://raw.githubusercontent.com/stianbrathen/faktiskorg-studio-plugins/main/plugins/scrollfortelling/0.1.1/bundle.json",
+      "changelog": "Teksten i boksene er fet, med litt mer luft mellom bokstavene",
+      "sha256": "2323b56371889d70f5704f4d3baf057162f8703d76547a7660887937fa94d66d"
     }
   ]
 }
