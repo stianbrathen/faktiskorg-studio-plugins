@@ -110,6 +110,15 @@ fi
 echo "→ Bygger bundle..."
 node build-bundle.js "$PLUGIN_SRC" "$BUNDLE_OUT"
 
+# Lisensierte fonter skal aldri ut i det offentlige registeret. NHG lå innebygd i some-bilde 0.1.1–0.1.2
+# og måtte fjernes fra git-historikken 16.12.2026. Fonter hentes fra Macen med local() i CSS.
+if grep -qE 'data:(font/|application/(x-)?font)|T1RUTwA|d09GMg|d09GRg' "$BUNDLE_OUT"; then
+  echo "❌ Bundlen inneholder en innebygd font (data:font/… eller base64 av OTF/WOFF)."
+  echo "   Fonter skal hentes fra Macen med local() i CSS, aldri ligge i pluginen. Begge repoene er offentlige."
+  rm -f "$BUNDLE_OUT"
+  exit 1
+fi
+
 # 2) Oppdater registry.json
 echo "→ Oppdaterer registry.json..."
 CHANGELOG_ESCAPED=$(node -e "console.log(JSON.stringify(process.argv[1]))" "$CHANGELOG")
