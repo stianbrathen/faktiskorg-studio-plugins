@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T12:20:05Z",
+  "updatedAt": "2026-12-16T12:26:48Z",
   "plugins": [
     {
       "id": "looping-video",
@@ -255,12 +255,12 @@
     {
       "id": "bevissikring",
       "name": "Bevissikring",
-      "version": "0.1.4",
+      "version": "0.1.5",
       "description": "Sikre nettsider og SoMe-innlegg før de forsvinner — hele siden, mens den rulles, PDF, nettarkiv, tekst, bilder og video, med manifest, sjekksum og uavhengig tidsstempel for hver sikring, samlet per sak. Profiler og innlegg (Facebook m.fl.), stikkprøver over tid (X, YouTube), «Bare video», import av skjermbilder og opptak fra mobil, søk i tekst, tale og tekst i bilder, «Følg med» når innhold endres eller slettes, kryptert arkiv og Chrome-utvidelse.",
       "minStudioVersion": "0.7.13",
-      "bundleUrl": "https://raw.githubusercontent.com/stianbrathen/faktiskorg-studio-plugins/main/plugins/bevissikring/0.1.4/bundle.json",
-      "changelog": "«Verifiser» på hver sikring åpner video og bilder i Verifisering med sak og fingeravtrykk (krever Studio 0.8.39). Arkivet blir felles saksregister i Studio.",
-      "sha256": "c44ab0c3a389ba87f53f12ef9c866d693eea29ad8f33a0a99560ae72f05ece73"
+      "bundleUrl": "https://raw.githubusercontent.com/stianbrathen/faktiskorg-studio-plugins/main/plugins/bevissikring/0.1.5/bundle.json",
+      "changelog": "«Verifiser» sier fra hvis Verifisering må oppdateres først, i stedet for å åpne den tom.",
+      "sha256": "4b119a2413663168655f66344484f44c98f0fa17f56bfa4b8444b06c3cd232c0"
     },
     {
       "id": "podkast",
