@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T12:36:15Z",
+  "updatedAt": "2026-12-16T12:36:21Z",
   "plugins": [
     {
       "id": "looping-video",
@@ -255,12 +255,12 @@
     {
       "id": "bevissikring",
       "name": "Bevissikring",
-      "version": "0.1.5",
+      "version": "0.1.6",
       "description": "Sikre nettsider og SoMe-innlegg før de forsvinner — hele siden, mens den rulles, PDF, nettarkiv, tekst, bilder og video, med manifest, sjekksum og uavhengig tidsstempel for hver sikring, samlet per sak. Profiler og innlegg (Facebook m.fl.), stikkprøver over tid (X, YouTube), «Bare video», import av skjermbilder og opptak fra mobil, søk i tekst, tale og tekst i bilder, «Følg med» når innhold endres eller slettes, kryptert arkiv og Chrome-utvidelse.",
       "minStudioVersion": "0.7.13",
-      "bundleUrl": "https://raw.githubusercontent.com/stianbrathen/faktiskorg-studio-plugins/main/plugins/bevissikring/0.1.5/bundle.json",
-      "changelog": "«Verifiser» sier fra hvis Verifisering må oppdateres først, i stedet for å åpne den tom.",
-      "sha256": "4b119a2413663168655f66344484f44c98f0fa17f56bfa4b8444b06c3cd232c0"
+      "bundleUrl": "https://raw.githubusercontent.com/stianbrathen/faktiskorg-studio-plugins/main/plugins/bevissikring/0.1.6/bundle.json",
+      "changelog": "«Koblet til»: sikringskortet viser verifiseringsrapportene som er laget fra sikringen. Tar imot lenker fra Verifisering (krever Studio 0.8.40).",
+      "sha256": "586c4e4f24c33fa0e486ec45823a740ad0835c214962e01e4f303ea3f84f6a8b"
     },
     {
       "id": "podkast",
