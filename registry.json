@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T14:50:42Z",
+  "updatedAt": "2026-12-16T15:00:02Z",
   "plugins": [
     {
       "id": "looping-video",
@@ -369,12 +369,12 @@
     {
       "id": "lydanalyse",
       "name": "Lydanalyse",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "description": "Undersøk et lydopptak eller lyden i en video: spektrogram med avspilling av utsnitt, format og metadata, øvre båndgrense (tidligere komprimering), sprang i bakgrunnsstøyen, digital stillhet og skjøter, og strømnettets brum (50 Hz), som kan sammenlignes med målt nettfrekvens i Norden (Fingrid) for å kontrollere tidspunktet. Lagrer en rapport. Alt lokalt — ingen samlet ekte/redigert-dom.",
       "minStudioVersion": "0.8.44",
-      "bundleUrl": "https://raw.githubusercontent.com/stianbrathen/faktiskorg-studio-plugins/main/plugins/lydanalyse/0.1.0/bundle.json",
-      "changelog": "Ny plugin: spektrogram med avspilling, format og metadata, båndgrense, sprang i bakgrunnsstøyen, og strømnettets brum sammenlignet med målt nettfrekvens i Norden (Fingrid). Krever Studio 0.8.44.",
-      "sha256": "4c3dc9cf676e0ff22fbd5cb2c40cc14cda23b382d5334a08e0b1103f84871513"
+      "bundleUrl": "https://raw.githubusercontent.com/stianbrathen/faktiskorg-studio-plugins/main/plugins/lydanalyse/0.1.1/bundle.json",
+      "changelog": "Spektrogrammet og kurvene strekkes ikke lenger når vinduet endrer størrelse.",
+      "sha256": "cd8a6401f16e19b39700711bbeff5f139228720951cb4fc62602e0c937a882a7"
     }
   ]
 }
