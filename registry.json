@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T12:36:21Z",
+  "updatedAt": "2026-12-16T12:36:26Z",
   "plugins": [
     {
       "id": "looping-video",
@@ -205,12 +205,12 @@
     {
       "id": "skjermarkiv",
       "name": "Skjermarkiv",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "description": "Søkbar oversikt over skjermbilder og skjermopptak: velg en mappe, så finner Studio nøkkelbilder i klippene og leser teksten på skjermen med Apple Vision — helt lokalt. Søk, filtrer og hopp rett til riktig tidspunkt. Samme arkivformat som nettsiden Skjermarkiv.",
       "minStudioVersion": "0.7.8",
-      "bundleUrl": "https://raw.githubusercontent.com/stianbrathen/faktiskorg-studio-plugins/main/plugins/skjermarkiv/0.1.1/bundle.json",
-      "changelog": "Sidepanel og forhåndsvisning kan rulles på små skjermer",
-      "sha256": "a91cf16f1706fac86dcd69ab198180a20aa582cb9c77853caea4068c6b4d012b"
+      "bundleUrl": "https://raw.githubusercontent.com/stianbrathen/faktiskorg-studio-plugins/main/plugins/skjermarkiv/0.1.2/bundle.json",
+      "changelog": "Nytt arkiv fra en sak i Bevissikring: les tekst i skjermbilder, bilder og video fra alle sikringene i saken (krever Studio 0.8.39).",
+      "sha256": "bc1e118b886092e30142c64ae5ce6c54bf77728999230b949acafc3ea739431d"
     },
     {
       "id": "loop-illustrasjon",
