@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T11:19:50Z",
+  "updatedAt": "2026-12-16T11:31:00Z",
   "plugins": [
     {
       "id": "looping-video",
@@ -105,12 +105,12 @@
     {
       "id": "some-bilde",
       "name": "SoMe-bilde",
-      "version": "0.1.4",
+      "version": "0.1.5",
       "description": "Lag kvadratiske bilder til Facebook og sosiale medier: bakgrunnsbilde (eller to med delestrek), Faktisk-logo, tekst med blå bokser og automatisk linjedeling, partnerlogo og fades. Eksporter som PNG/JPG eller kopier rett til utklippstavlen.",
       "minStudioVersion": "0.2.0",
-      "bundleUrl": "https://raw.githubusercontent.com/stianbrathen/faktiskorg-studio-plugins/main/plugins/some-bilde/0.1.4/bundle.json",
-      "changelog": "Eksport stenges og et tydelig varsel vises hvis fonten Haas Grot Text 75 Bold ikke er installert. «Sjekk igjen» etter installering.",
-      "sha256": "4b11258a20bba418fd64f9be6e960c07fe24adea3a7bfe7035164649ebbc4b60"
+      "bundleUrl": "https://raw.githubusercontent.com/stianbrathen/faktiskorg-studio-plugins/main/plugins/some-bilde/0.1.5/bundle.json",
+      "changelog": "Felles fontsjekk: varsel med «Installer fra Faktisk Fonter» når Haas Grot Text mangler, eksport stengt til den er installert.",
+      "sha256": "e9ac86f7a46cb71c918ab44b8ad345fc4a19ae1cda758421f7def9e4f44564d0"
     },
     {
       "id": "bilde-sensur",
