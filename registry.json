@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T14:50:33Z",
+  "updatedAt": "2026-12-16T14:50:42Z",
   "plugins": [
     {
       "id": "looping-video",
@@ -325,12 +325,12 @@
     {
       "id": "verifisering",
       "name": "Verifisering",
-      "version": "0.3.2",
+      "version": "0.3.3",
       "description": "Hjelp til å vurdere om en video eller et bilde er ekte: leser Content Credentials (C2PA), IPTC/XMP, EXIF, JPEG-spor og videoens metadata, og lager enkeltbilder, kantbilder, forskjellskart og parallakse du vurderer selv. Lyd og leppesynk, sol og skygge, tekst over tid og bildesøk. Lagrer en rapport. Alt lokalt — ingen samlet ekte/falsk-dom.",
       "minStudioVersion": "0.7.13",
-      "bundleUrl": "https://raw.githubusercontent.com/stianbrathen/faktiskorg-studio-plugins/main/plugins/verifisering/0.3.2/bundle.json",
-      "changelog": "Fra en sikring: rapporten lagres i saken med sjekksummer og tidsstempel, eksterne tjenester logges i saken, og «Sikre i saken» sender en lenke til Bevissikring (krever Studio 0.8.40).",
-      "sha256": "ff18d326d799cfd07d43eb60194ec37c7f864808464657e9c73e1d7a8ec1cb75"
+      "bundleUrl": "https://raw.githubusercontent.com/stianbrathen/faktiskorg-studio-plugins/main/plugins/verifisering/0.3.3/bundle.json",
+      "changelog": "Knapp på lydfanen: «Undersøk lyden i Lydanalyse» (sender fila videre når den kommer fra en sak).",
+      "sha256": "d67e65a14e6f48fa134ab958ec48d4d4f4dd562c5c7f62ec126e642c861f560d"
     },
     {
       "id": "presentasjon",
