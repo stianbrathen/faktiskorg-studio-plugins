@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T12:44:26Z",
+  "updatedAt": "2026-12-17T13:51:48Z",
   "plugins": [
     {
       "id": "looping-video",
@@ -325,12 +325,12 @@
     {
       "id": "verifisering",
       "name": "Verifisering",
-      "version": "0.8.0",
+      "version": "0.8.1",
       "description": "Hjelp til å vurdere om en video eller et bilde er ekte: leser Content Credentials (C2PA), IPTC/XMP, EXIF, JPEG-spor og videoens metadata, og lager enkeltbilder, kantbilder, forskjellskart og parallakse du vurderer selv. Lyd og leppesynk, sol og skygge, tekst over tid og bildesøk. Lagrer en rapport. Alt lokalt — ingen samlet ekte/falsk-dom.",
       "minStudioVersion": "0.7.13",
-      "bundleUrl": "https://raw.githubusercontent.com/stianbrathen/faktiskorg-studio-plugins/main/plugins/verifisering/0.8.0/bundle.json",
-      "changelog": "Testversjon i Faktisk Research: «Redigert? (test)» under Bilder viser et varmekart over mulig redigerte områder (TruFor). Krever Research 0.8.48 og modellfila, som Faktisk deler internt.",
-      "sha256": "11673ee341acd3091408aa87c52ea9509e17636292e071df263c8cc7277df859"
+      "bundleUrl": "https://raw.githubusercontent.com/stianbrathen/faktiskorg-studio-plugins/main/plugins/verifisering/0.8.1/bundle.json",
+      "changelog": "Redigeringskart (test): modellen kan lastes ned i appen når lisensen gir tilgang. Krever Research 0.8.49.",
+      "sha256": "f53b5ec1c2a4aace4c448dab43e973adf53d62772422a574776ea90484520ceb"
     },
     {
       "id": "presentasjon",
