@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T09:39:06Z",
+  "updatedAt": "2026-12-17T09:49:38Z",
   "plugins": [
     {
       "id": "looping-video",
@@ -355,16 +355,16 @@
     {
       "id": "scrollfortelling",
       "name": "Scrollfortelling",
-      "version": "0.1.5",
+      "version": "0.1.6",
       "description": "Bilde eller video som står stille mens korte tekstbokser glir over, ett steg per skjermhøyde. Fast høyde fra start, så artikkelen aldri hopper. Med råd mens du skriver, og «Hva har du?» som foreslår hvordan stoffet ditt kan vises. Genererer embed for Labrador.",
       "beta": true,
       "betaUsers": [
         "01311650d5f207c4b9320ef594f25da6db6a10f97916364cbcba4f39661d6635"
       ],
       "minStudioVersion": "0.8.0",
-      "bundleUrl": "https://raw.githubusercontent.com/stianbrathen/faktiskorg-studio-plugins/main/plugins/scrollfortelling/0.1.5/bundle.json",
-      "changelog": "Flere markeringer i samme steg, og zoomen kan tilpasse seg så alle synes. Markeringene kan komme samtidig eller én etter én.",
-      "sha256": "53da48940ea00b79215a5019753905b18192d5cadbe678c875d137455881e755"
+      "bundleUrl": "https://raw.githubusercontent.com/stianbrathen/faktiskorg-studio-plugins/main/plugins/scrollfortelling/0.1.6/bundle.json",
+      "changelog": "Den første markeringen glir videre til neste steg; de andre blekner ut og kommer inn igjen når bildet står stille.",
+      "sha256": "41e5b2b5bb188f766def15a2402e2a47ef8777eaf5737299f21ab8dda68d0f7e"
     },
     {
       "id": "lydanalyse",
