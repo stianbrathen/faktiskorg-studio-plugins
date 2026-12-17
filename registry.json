@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T08:20:56Z",
+  "updatedAt": "2026-12-17T08:31:00Z",
   "plugins": [
     {
       "id": "looping-video",
@@ -325,12 +325,12 @@
     {
       "id": "verifisering",
       "name": "Verifisering",
-      "version": "0.4.0",
+      "version": "0.5.0",
       "description": "Hjelp til å vurdere om en video eller et bilde er ekte: leser Content Credentials (C2PA), IPTC/XMP, EXIF, JPEG-spor og videoens metadata, og lager enkeltbilder, kantbilder, forskjellskart og parallakse du vurderer selv. Lyd og leppesynk, sol og skygge, tekst over tid og bildesøk. Lagrer en rapport. Alt lokalt — ingen samlet ekte/falsk-dom.",
       "minStudioVersion": "0.7.13",
-      "bundleUrl": "https://raw.githubusercontent.com/stianbrathen/faktiskorg-studio-plugins/main/plugins/verifisering/0.4.0/bundle.json",
-      "changelog": "Bildeanalyse: nye visninger Forsterk, Støy, Kloning (finner kopierte områder automatisk), Feilnivå (ELA) og JPEG-spøkelse.",
-      "sha256": "02c4b021d31b0588d06a111161e56fc8c03204d6a68b732b1a41f8af1b4c3762"
+      "bundleUrl": "https://raw.githubusercontent.com/stianbrathen/faktiskorg-studio-plugins/main/plugins/verifisering/0.5.0/bundle.json",
+      "changelog": "Tekst: finner skjult tekst og instrukser til AI i Word og PDF, viser redigeringshistorikk i Word, merker ord med bokstaver fra andre alfabeter, og kan sjekke lenker, DOI-er og kildelister på nett (krever Studio/Research 0.8.45).",
+      "sha256": "e55a70b0b73a8143c34fee7698c55fbdd7b5fbb15f4ce39f174c569509830c89"
     },
     {
       "id": "presentasjon",
