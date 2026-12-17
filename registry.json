@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T11:20:47Z",
+  "updatedAt": "2026-12-17T11:23:35Z",
   "plugins": [
     {
       "id": "looping-video",
@@ -355,16 +355,16 @@
     {
       "id": "scrollfortelling",
       "name": "Scrollfortelling",
-      "version": "0.1.7",
+      "version": "0.1.8",
       "description": "Bilde eller video som står stille mens korte tekstbokser glir over, ett steg per skjermhøyde. Fast høyde fra start, så artikkelen aldri hopper. Med råd mens du skriver, og «Hva har du?» som foreslår hvordan stoffet ditt kan vises. Genererer embed for Labrador.",
       "beta": true,
       "betaUsers": [
         "01311650d5f207c4b9320ef594f25da6db6a10f97916364cbcba4f39661d6635"
       ],
       "minStudioVersion": "0.8.0",
-      "bundleUrl": "https://raw.githubusercontent.com/stianbrathen/faktiskorg-studio-plugins/main/plugins/scrollfortelling/0.1.7/bundle.json",
-      "changelog": "Kompakt visning i Labradors redigering: bilde, merkelapp og tekstene i stedet for et langt tomt felt. I artikkelen er alt som før.",
-      "sha256": "495907d023df8092bc3ab1a60498a0c0ffa26b0f82efbd96d5e9854c9426c7f9"
+      "bundleUrl": "https://raw.githubusercontent.com/stianbrathen/faktiskorg-studio-plugins/main/plugins/scrollfortelling/0.1.8/bundle.json",
+      "changelog": "Kompakt visning også i forhåndsvisninger som vokser med innholdet (Labradors redigering). Varsler ikke lenger om manglende bilde i steg 2 og utover når stilen bruker ett bilde.",
+      "sha256": "1a26e63248deba4a72af516a4794fa994f13ac46a42c776d04435a3b347f8de1"
     },
     {
       "id": "lydanalyse",
