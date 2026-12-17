@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T09:29:34Z",
+  "updatedAt": "2026-12-17T09:39:06Z",
   "plugins": [
     {
       "id": "looping-video",
@@ -255,12 +255,12 @@
     {
       "id": "bevissikring",
       "name": "Bevissikring",
-      "version": "0.1.8",
+      "version": "0.1.9",
       "description": "Sikre nettsider og SoMe-innlegg før de forsvinner — hele siden, mens den rulles, PDF, nettarkiv, tekst, bilder og video, med manifest, sjekksum og uavhengig tidsstempel for hver sikring, samlet per sak. Profiler og innlegg (Facebook m.fl.), stikkprøver over tid (X, YouTube), «Bare video», import av skjermbilder og opptak fra mobil, søk i tekst, tale og tekst i bilder, «Følg med» når innhold endres eller slettes, kryptert arkiv og Chrome-utvidelse.",
       "minStudioVersion": "0.7.13",
-      "bundleUrl": "https://raw.githubusercontent.com/stianbrathen/faktiskorg-studio-plugins/main/plugins/bevissikring/0.1.8/bundle.json",
-      "changelog": "Ryddigere venstrefelt: knappene og meldingene ligger i en fast bunn og dekker ikke lenger noe, meldingene vises i sin helhet, og innstillinger, Chrome-utvidelse og noen tips kan foldes ut.",
-      "sha256": "c8a58b92f8643cd485e159a56f128dc1e3f039fb07d9c51d50b1679998628fec"
+      "bundleUrl": "https://raw.githubusercontent.com/stianbrathen/faktiskorg-studio-plugins/main/plugins/bevissikring/0.1.9/bundle.json",
+      "changelog": "Kan åpnes direkte i en sak fra forsiden i Faktisk Research.",
+      "sha256": "f2281204486c8576763024272999af4fb178d7efa73c4832f93999cb05501e0b"
     },
     {
       "id": "podkast",
