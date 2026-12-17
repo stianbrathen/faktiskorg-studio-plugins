@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T08:31:00Z",
+  "updatedAt": "2026-12-17T08:37:42Z",
   "plugins": [
     {
       "id": "looping-video",
@@ -355,16 +355,16 @@
     {
       "id": "scrollfortelling",
       "name": "Scrollfortelling",
-      "version": "0.1.2",
+      "version": "0.1.3",
       "description": "Bilde eller video som står stille mens korte tekstbokser glir over, ett steg per skjermhøyde. Fast høyde fra start, så artikkelen aldri hopper. Med råd mens du skriver, og «Hva har du?» som foreslår hvordan stoffet ditt kan vises. Genererer embed for Labrador.",
       "beta": true,
       "betaUsers": [
         "01311650d5f207c4b9320ef594f25da6db6a10f97916364cbcba4f39661d6635"
       ],
       "minStudioVersion": "0.8.0",
-      "bundleUrl": "https://raw.githubusercontent.com/stianbrathen/faktiskorg-studio-plugins/main/plugins/scrollfortelling/0.1.2/bundle.json",
-      "changelog": "Seks måter teksten kan komme på: kort, blå bokser, stor tekst, zoom til detalj, bokser som blir stående og bokser festet til steder. Stikktittel per steg.",
-      "sha256": "05a42360d3276a4b1399ed238b91fbff688834077a871e733de78f2f601df5a7"
+      "bundleUrl": "https://raw.githubusercontent.com/stianbrathen/faktiskorg-studio-plugins/main/plugins/scrollfortelling/0.1.3/bundle.json",
+      "changelog": "Markeringen i «Zoom til detalj» kan styres: størrelse vises i bildet, hvit som standard, valgfri farge og tykkelse, og pulsering.",
+      "sha256": "2df8249c48a30a33dd0cd29680d28c34210c4279022d658e99f16b8d1cae9605"
     },
     {
       "id": "lydanalyse",
