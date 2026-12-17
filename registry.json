@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T09:59:46Z",
+  "updatedAt": "2026-12-17T10:05:56Z",
   "plugins": [
     {
       "id": "looping-video",
@@ -345,12 +345,12 @@
     {
       "id": "grafikkverktoy",
       "name": "Grafikkverktøy",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "description": "Rydd logoer: lim inn SVG-kode eller åpne SVG, PNG, WebP eller JPG, fjern bakgrunn og hvite flater, lag ensfarget versjon (hvite deler blir hull), beskjær eller legg logoen på en flate, og last ned som SVG, gjennomsiktig PNG eller PDF. Med Chrome-utvidelsen Logohenter for å hente logoer fra nettsider.",
       "minStudioVersion": "0.7.0",
-      "bundleUrl": "https://raw.githubusercontent.com/stianbrathen/faktiskorg-studio-plugins/main/plugins/grafikkverktoy/0.1.0/bundle.json",
-      "changelog": "Ny plugin: rydd logoer (SVG, PNG, WebP, JPG) – fjern bakgrunn, ensfarget med hull, beskjær eller legg på flate, last ned som SVG, PNG eller PDF. Med Chrome-utvidelsen Logohenter.",
-      "sha256": "dc6c25061ef84643da7a9c27766762f45d92ecd90fc499e5d56692645a646823"
+      "bundleUrl": "https://raw.githubusercontent.com/stianbrathen/faktiskorg-studio-plugins/main/plugins/grafikkverktoy/0.1.1/bundle.json",
+      "changelog": "«Hent Chrome-utvidelsen» åpner nå Logohenter i Chrome Web Store",
+      "sha256": "4f5984399807e3b33423661104612f05d7e6adba74539178086cdb68c58ab502"
     },
     {
       "id": "scrollfortelling",
