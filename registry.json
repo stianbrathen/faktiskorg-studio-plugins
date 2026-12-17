@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T11:17:21Z",
+  "updatedAt": "2026-12-17T11:20:47Z",
   "plugins": [
     {
       "id": "looping-video",
@@ -325,12 +325,12 @@
     {
       "id": "verifisering",
       "name": "Verifisering",
-      "version": "0.5.0",
+      "version": "0.6.0",
       "description": "Hjelp til å vurdere om en video eller et bilde er ekte: leser Content Credentials (C2PA), IPTC/XMP, EXIF, JPEG-spor og videoens metadata, og lager enkeltbilder, kantbilder, forskjellskart og parallakse du vurderer selv. Lyd og leppesynk, sol og skygge, tekst over tid og bildesøk. Lagrer en rapport. Alt lokalt — ingen samlet ekte/falsk-dom.",
       "minStudioVersion": "0.7.13",
-      "bundleUrl": "https://raw.githubusercontent.com/stianbrathen/faktiskorg-studio-plugins/main/plugins/verifisering/0.5.0/bundle.json",
-      "changelog": "Tekst: finner skjult tekst og instrukser til AI i Word og PDF, viser redigeringshistorikk i Word, merker ord med bokstaver fra andre alfabeter, og kan sjekke lenker, DOI-er og kildelister på nett (krever Studio/Research 0.8.45).",
-      "sha256": "e55a70b0b73a8143c34fee7698c55fbdd7b5fbb15f4ce39f174c569509830c89"
+      "bundleUrl": "https://raw.githubusercontent.com/stianbrathen/faktiskorg-studio-plugins/main/plugins/verifisering/0.6.0/bundle.json",
+      "changelog": "Bilder: finner prompt og innstillinger fra bildeprogrammer (Stable Diffusion, ComfyUI, Midjourney m.fl.) i fila, ny visning Spekter for regelmessige mønstre, og en sjekkliste for typiske AI-feil som kommer med i rapporten.",
+      "sha256": "c2980c85f79da95eded8c209e75a12af5da4eb3d2c80610b2bfdff0b10a6c3d0"
     },
     {
       "id": "presentasjon",
