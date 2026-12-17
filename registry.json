@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T11:23:35Z",
+  "updatedAt": "2026-12-17T11:36:37Z",
   "plugins": [
     {
       "id": "looping-video",
@@ -325,12 +325,12 @@
     {
       "id": "verifisering",
       "name": "Verifisering",
-      "version": "0.6.0",
+      "version": "0.7.0",
       "description": "Hjelp til å vurdere om en video eller et bilde er ekte: leser Content Credentials (C2PA), IPTC/XMP, EXIF, JPEG-spor og videoens metadata, og lager enkeltbilder, kantbilder, forskjellskart og parallakse du vurderer selv. Lyd og leppesynk, sol og skygge, tekst over tid og bildesøk. Lagrer en rapport. Alt lokalt — ingen samlet ekte/falsk-dom.",
       "minStudioVersion": "0.7.13",
-      "bundleUrl": "https://raw.githubusercontent.com/stianbrathen/faktiskorg-studio-plugins/main/plugins/verifisering/0.6.0/bundle.json",
-      "changelog": "Bilder: finner prompt og innstillinger fra bildeprogrammer (Stable Diffusion, ComfyUI, Midjourney m.fl.) i fila, ny visning Spekter for regelmessige mønstre, og en sjekkliste for typiske AI-feil som kommer med i rapporten.",
-      "sha256": "c2980c85f79da95eded8c209e75a12af5da4eb3d2c80610b2bfdff0b10a6c3d0"
+      "bundleUrl": "https://raw.githubusercontent.com/stianbrathen/faktiskorg-studio-plugins/main/plugins/verifisering/0.7.0/bundle.json",
+      "changelog": "Sjekklisten viser bildet ved siden av, med tekst, ansikter og hender markert og uleselig tekst flagget. Klikk et punkt for å se hvor, klikk for å forstørre. Krever Studio/Research 0.8.47.",
+      "sha256": "6ae60d08031ee39c9b24f68c0b07fe3ffe50f0d28c2848fd595e511d2da9940f"
     },
     {
       "id": "presentasjon",
